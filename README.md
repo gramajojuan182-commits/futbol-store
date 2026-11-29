@@ -1,2 +1,2 @@
 # mis-proyectos-tecnicos
-Proyectos de electrónica, programación y automatización. Incluye prácticas, circuitos, códigos y nuevos aprendizajes.
+Bienvenidos a Fútbol Store. Encontrá pelotas de fútbol de las mejores marcas, como Adidas, Nike y Puma. Conocé nuestros modelos, características y precios, y elegí la pelota ideal para jugar.
